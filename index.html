@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Viver de Padaria - Transforme sua paixão por panificação em um negócio lucrativo">
+    <title>Viver de Padaria - Garanta sua Vaga</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Google Tag Manager - paste your GTM code here -->
+    <!-- Example:
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-XXXXXXX');</script>
+    -->
+    <!-- End Google Tag Manager -->
+    
+    <!-- Facebook Pixel / Other Tracking Pixels - paste code here -->
+    <!-- Example:
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', 'YOUR_PIXEL_ID');
+    fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=YOUR_PIXEL_ID&ev=PageView&noscript=1"
+    /></noscript>
+    -->
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Google Tag Manager (noscript) - paste your GTM noscript code here -->
+    <!-- Example:
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-XXXXXXX"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    -->
+    <!-- End Google Tag Manager (noscript) -->
+
+    <!-- Header Section -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="assets/logo.png" alt="Viver de Padaria Logo">
+                </div>
+                <button class="cta-button header-cta" id="headerCta">
+                    Garanta sua vaga
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <main>
+        <section class="hero-section">
+            <div class="hero-background">
+                <img src="assets/banner_01.png" alt="Viver de Padaria" class="hero-bg-image">
+                <div class="hero-overlay"></div>
+            </div>
+            
+            <div class="container">
+                <div class="hero-content">
+                    <!-- Left Column: Text Content -->
+                    <div class="hero-text">
+                        <h1 class="hero-title">
+                            Transforme sua Paixão em um Negócio Lucrativo
+                        </h1>
+                        <p class="hero-subtitle">
+                            Descubra como viver de padaria e conquistar sua independência financeira com técnicas comprovadas
+                        </p>
+                        <div class="hero-features">
+                            <div class="feature-item">
+                                <span class="feature-icon">✓</span>
+                                <span class="feature-text">Método validado por centenas de alunos</span>
+                            </div>
+                            <div class="feature-item">
+                                <span class="feature-icon">✓</span>
+                                <span class="feature-text">Aulas práticas e direto ao ponto</span>
+                            </div>
+                            <div class="feature-item">
+                                <span class="feature-icon">✓</span>
+                                <span class="feature-text">Suporte personalizado</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Form -->
+                    <div class="hero-form-wrapper">
+                        <div class="form-card">
+                            <h2 class="form-title">Preencha o formulário abaixo.</h2>
+                            <p class="form-subtitle">A equipe entra em contato em até 48 horas para apresentar a proposta e confirmar sua vaga.</p>
+                            
+                            <form id="leadForm" class="lead-form" novalidate>
+                                <!-- Name Field -->
+                                <div class="form-group">
+                                    <label for="name" class="form-label">Seu Nome</label>
+                                    <input 
+                                        type="text" 
+                                        id="name" 
+                                        name="name" 
+                                        class="form-input" 
+                                        placeholder="Seu Nome"
+                                        required
+                                        autocomplete="name"
+                                    >
+                                    <span class="form-error" id="nameError"></span>
+                                </div>
+
+                                <!-- Phone Field -->
+                                <div class="form-group">
+                                    <label for="phone" class="form-label">Telefone</label>
+                                    <input 
+                                        type="tel" 
+                                        id="phone" 
+                                        name="phone" 
+                                        class="form-input" 
+                                        placeholder="Telefone"
+                                        required
+                                        autocomplete="tel"
+                                    >
+                                    <span class="form-error" id="phoneError"></span>
+                                </div>
+
+                                <!-- Email Field -->
+                                <div class="form-group">
+                                    <label for="email" class="form-label">Seu E-mail</label>
+                                    <input 
+                                        type="email" 
+                                        id="email" 
+                                        name="email" 
+                                        class="form-input" 
+                                        placeholder="Seu E-mail"
+                                        required
+                                        autocomplete="email"
+                                    >
+                                    <span class="form-error" id="emailError"></span>
+                                </div>
+
+                                <!-- Monthly Income Field -->
+                                <div class="form-group">
+                                    <label for="income" class="form-label">Faturamento mensal da sua padaria</label>
+                                    <select 
+                                        id="income" 
+                                        name="income" 
+                                        class="form-input" 
+                                        required
+                                    >
+                                        <option value="">Faturamento mensal da sua padaria</option>
+                                        <option value="0-1000">Até R$ 1.000</option>
+                                        <option value="1000-3000">R$ 1.000 - R$ 3.000</option>
+                                        <option value="3000-5000">R$ 3.000 - R$ 5.000</option>
+                                        <option value="5000-10000">R$ 5.000 - R$ 10.000</option>
+                                        <option value="10000+">Acima de R$ 10.000</option>
+                                    </select>
+                                    <span class="form-error" id="incomeError"></span>
+                                </div>
+
+                                <!-- Challenge Field -->
+                                <div class="form-group">
+                                    <label for="challenge" class="form-label">Qual o seu maior desafio hoje?</label>
+                                    <textarea 
+                                        id="challenge" 
+                                        name="challenge" 
+                                        class="form-input form-textarea" 
+                                        placeholder="Qual o seu maior desafio hoje?"
+                                        rows="4"
+                                        required
+                                    ></textarea>
+                                    <span class="form-error" id="challengeError"></span>
+                                </div>
+
+                                <!-- Submit Button -->
+                                <button type="submit" class="cta-button form-submit" id="formSubmit">
+                                    Quero garantir minha vaga
+                                </button>
+
+                                <!-- Privacy Policy -->
+                                <p class="form-privacy">
+                                    Seus dados são confidenciais e nunca serão compartilhados com terceiros. Ao enviar, você concorda com nossa <a href="#" class="privacy-link">Política de Privacidade</a>.
+                                </p>
+
+                                <!-- Success Message -->
+                                <div class="form-message success-message" id="successMessage">
+                                    ✓ Enviado com sucesso! Em breve entraremos em contato.
+                                </div>
+
+                                <!-- Error Message -->
+                                <div class="form-message error-message" id="errorMessage">
+                                    ✗ Erro ao enviar. Por favor, tente novamente.
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
